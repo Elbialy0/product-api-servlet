@@ -101,7 +101,7 @@ public class ProductDAO implements ProductRepository {
             preparedStatement.setString(1,category);
             ResultSet resultSet = preparedStatement.executeQuery();
             while (resultSet.next()){
-                products.add(new Product(resultSet.getLong("id"),resultSet.getString("nama"),
+                products.add(new Product(resultSet.getLong("id"),resultSet.getString("name"),
                         resultSet.getString("category"),resultSet.getInt("quantity")));
             }
 

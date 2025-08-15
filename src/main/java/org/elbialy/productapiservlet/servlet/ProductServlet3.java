@@ -12,7 +12,7 @@ import org.elbialy.productapiservlet.service.ProductService;
 import java.io.IOException;
 import java.util.List;
 
-@WebServlet("products-3")
+@WebServlet("/productII")
 public class ProductServlet3 extends HttpServlet {
     ProductService productService = new ProductService();
     @Override
